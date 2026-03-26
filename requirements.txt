@@ -1,5 +1,5 @@
 python-telegram-bot==13.7
-requests==2.32.4
+requests==2.33.0
 telethon==1.21.1
 cryptography==46.0.5
 aiosqlite==0.16.0
